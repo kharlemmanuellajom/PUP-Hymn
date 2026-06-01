@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUP Hymn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <img src="PUP-logo.png" class="logo" alt="PUP Logo">
+        <div class="header-title">
+            POLYTECHNIC UNIVERSITY OF THE PHILIPPINES
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="left-column">
+            <img src="pup-monument.jpg" alt="PUP Monument">
+            <h2>PUP HYMN</h2>
+            
+            <div class="custom-audio-player">
+                <audio id="audio">
+                    <source src="Imno ng PUP (The PUP Hymn).mp3" type="audio/mpeg">
+                </audio>
+                
+                <button id="play-pause-btn">▶</button>
+                
+                <div class="progress-wrapper">
+                    <input type="range" id="seek-bar" value="0" min="0" step="0.1">
+                </div>
+                
+                <div id="time-display">0:00 / 0:00</div>
+
+                <button id="mute-btn">🔊</button>
+                <input type="range" id="volume-bar" min="0" max="1" step="0.05" value="1">
+                
+                <select id="speed-select" title="Playback Speed">
+                    <option value="0.5">0.5x</option>
+                    <option value="0.75">0.75x</option>
+                    <option value="1" selected>1x</option>
+                    <option value="1.25">1.25x</option>
+                    <option value="1.5">1.5x</option>
+                    <option value="2">2x</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="right-column" id="lyrics">
+            <p data-time="0"> </p>
+            <p data-time="2">*Intro*</p>
+            <p data-time="12">Sintang Paaralan</p>
+            <p data-time="15">Tanglaw ka ng bayan</p>
+            <p data-time="18">Pandayan ng isip ng kabataan</p>
+            <p data-time="23">Kami ay dumating nang salat sa yaman</p>
+            <p data-time="29">Hanap na dunong ay iyong alay</p>
+            <p data-time="35">Ang layunin mong makatao</p>
+            <p data-time="41">Dinarangal ang Pilipino</p>
+            <p data-time="47">Ang iyong aral, diwa, adhikang taglay</p>
+            <p data-time="53">PUP, aming gabay</p>
+            <p data-time="56">Paaralang dakila</p>
+            <p data-time="62">PUP, pinagpala</p>
+            <p data-time="68">Gagamitin ang karunungan</p>
+            <p data-time="74">Mula sa iyo, para sa bayan</p>
+            <p data-time="80">Ang iyong aral, diwa, adhikang taglay</p>
+            <p data-time="86">PUP, aming gabay</p>
+            <p data-time="89">Paaralang dakila</p>
+            <p data-time="95">PUP, pinagpala</p>
+            <p data-time="105"> </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
